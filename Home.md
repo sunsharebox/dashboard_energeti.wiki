@@ -1,4 +1,4 @@
-Welcome to the dashboard_magicmix wiki!
+Welcome to the dashboard_energeti wiki!
 
 Dashboard a créer pour un miroir magique (magic mirror ou smart mirror)
 Le code reste à développer !!
