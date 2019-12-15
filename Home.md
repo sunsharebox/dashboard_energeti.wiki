@@ -1,6 +1,6 @@
 Welcome to the dashboard_energeti wiki!
 
-Dashboard a créer pour un miroir magique (magic mirror ou smart mirror)
+Dashboard pour la boxénergie a créer pour un miroir magique (magic mirror ou smart mirror)
 **_Le code reste à développer _**!!
 
 ![magicmix](http://sunshare.fr/github/dashboard_datamix%20-%201.png)
