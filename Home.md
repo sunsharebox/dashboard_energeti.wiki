@@ -16,11 +16,12 @@ Infographie du concept :
 
 Proto de miroir magique :
 
-![proto_magicmix](https://pbs.twimg.com/media/EKUw8yzW4AAKdmz?format=jpg&name=360x360)
+![proto_energeti](https://pbs.twimg.com/media/EKUw8yzW4AAKdmz?format=jpg&name=360x360)
+![idéation_energeti](https://pbs.twimg.com/media/EKS05ZhXUAEMBzU?format=jpg&name=360x360)
 
 Proto de dasboard :
 
-![proto_écran](http://sunshare.fr/assets/images/SnSr_EcranDemo.png)
+![proto_écran](http://sunshare.fr/assets/images/SnSr_EcranDemo?format=png&name=360x360)
 
 Idéateurs :
 
