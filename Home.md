@@ -8,16 +8,20 @@ Dashboard pour la boxénergie a créer pour un miroir magique (magic mirror ou s
 Sources : 
 [Datamix Rennes 2019-déc](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
 
-Infographie du concapt :
+Infographie du concept :
+
 ![#Miroir_magique_concept](http://www.wiki-rennes.fr/images/thumb/d/d8/Groupe_Maison_Miroir_magique.jpg/800px-Groupe_Maison_Miroir_magique.jpg)
 
 Proto de miroir magique :
+
 ![proto_magicmix](https://pbs.twimg.com/media/EKUw8yzW4AAKdmz?format=jpg&name=360x360)
 
 Proto de dasboard :
+
 ![proto_écran](http://sunshare.fr/assets/images/SnSr_EcranDemo.png)
 
 Idéateurs :
+
 [SunShare - troc d'électricité](http://sunshare.fr)
 
 [Datamix Rennes 2019-déc](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
