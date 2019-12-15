@@ -1,7 +1,7 @@
 Welcome to the dashboard_energeti wiki!
 
 Dashboard a créer pour un miroir magique (magic mirror ou smart mirror)
-Le code reste à développer !!
+**_Le code reste à développer _**!!
 
 ![magicmix](http://sunshare.fr/github/dashboard_datamix%20-%201.png)
 
@@ -12,4 +12,9 @@ Sources :
 
 ![proto_magicmix](https://pbs.twimg.com/media/EKUw8yzW4AAKdmz?format=jpg&name=360x360)
 
-[idéateur](https://www.raspberrypi.org/blog/magic-mirror/)
+![proto_écran](http://sunshare.fr/assets/images/SnSr_EcranDemo.png)
+
+Idéateurs :
+[SunShare - troc d'électricité](http://sunshare.fr)
+[Datamix Rennes 2019-déc](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
+[magic mirror](https://www.raspberrypi.org/blog/magic-mirror/)
