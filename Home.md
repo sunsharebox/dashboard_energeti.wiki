@@ -6,7 +6,9 @@ Dashboard pour la boxénergie a créer pour un miroir magique (magic mirror ou s
 ![magicmix](http://sunshare.fr/github/dashboard_datamix%20-%201.png)
 
 Sources : 
-[Datamix Rennes 2019-déc](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
+ENEDIS et Rennes Métropole au [#Datamix déc 2019](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
+
+Licence : à définir....Contaminante ? Sans but lucratif ?
 
 Infographie du concept :
 
@@ -22,8 +24,12 @@ Proto de dasboard :
 
 Idéateurs :
 
+Mieux consommer avec [ENEDIS] (https://espace-client-particuliers.enedis.fr/web/espace-particuliers/mieux-consommer)
+
 [SunShare - troc d'électricité](http://sunshare.fr)
 
 [Datamix Rennes 2019-déc](http://www.wiki-rennes.fr/DataMix/Energ%C3%A9'Ti)
+
+[LabFab Rennes](http://www.labfab.fr/retour-sur-datamix/)
 
 [magic mirror](https://www.raspberrypi.org/blog/magic-mirror/)
